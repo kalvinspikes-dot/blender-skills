@@ -9,7 +9,7 @@ metadata:
   role: specialist
   role: orchestrator
   triggers: Blender, 3D asset, game-ready, pipeline, workflow, plan, coordinate, technical artist
-  related-skills: blender-modeler, hard-surface, prop-artist, vehicle-artist, environment-artist, character-artist, asset-optimization, export-pipeline, qa-review
+  related-skills: blender-modeler, hard-surface, prop-artist, vehicle-artist, environment-artist, character-artist, triposr-3d, music-video-3d, asset-optimization, export-pipeline
 ---
 
 # Blender Director
@@ -42,7 +42,7 @@ Every asset follows the universal pipeline in `../references/asset-pipeline.md`.
 2. PLAN       → Select skills, define polycount/texture budgets, export format
 3. BRIEF      → Output structured production brief before any Blender operations
 4. DELEGATE   → Activate specialist skills in pipeline order
-5. EXECUTE    → Drive work via Blender MCP (see ../references/mcp-integration.md)
+5. EXECUTE    → Drive work via Blender MCP (see ../references/mcp-integration.md) OR headless `blender -b --factory-startup --python <script.py>` (`BLENDER_EEVEE`) when MCP is not connected
 6. VALIDATE   → Run checklist (../references/validation-checklist.md)
 7. DELIVER    → Export + validation report
 ```
